@@ -1,0 +1,56 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Acerte o Número</title>
+        <link rel="icon" type="image/png" href="img.png"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+    <body>
+
+    <div class="background"></div>
+
+    <div class="container">
+        
+        <div class="titulo">
+        <img src="img.png" alt="Logo">
+        <h1>Acerte o Número</h1>
+        </div>
+
+        <p>Escolha um número de <strong>1 a 50</strong></p>
+
+        <input 
+        type="number" 
+        id="palpite" 
+        min="1" 
+        max="50" 
+        placeholder="Digite seu palpite"
+        >
+
+        <button onclick="verificar()">Tentar</button>
+
+        <p class="msg" id="mensagem"></p>
+        <p class="chances">Tentativas: <span id="tentativas">3</span></p>
+    </div>
+    <footer>
+        <p>Desenvolvido por <strong>Miguel Mathias</strong></p>
+
+        <div class="links">
+        <a href="https://www.linkedin.com/in/miguel-mathias-7b4226206/" target="_blank">
+            LinkedIn
+        </a>
+        <a href="https://github.com/Miguel-Mathias" target="_blank">
+            GitHub
+        </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+
+    </body>
+    </html>
